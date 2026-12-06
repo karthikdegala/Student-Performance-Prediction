@@ -36,7 +36,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
-## **Live Demo:**-(student-performance-prediction-4jwaxappbkprzsvvwiziwe6.streamlit.app)
+## **Live Demo:**-[Open Application](https://student-performance-prediction-4jwaxappbkprzsvvwiziwe6.streamlit.app/)
 ## Files
 - `app.py` — Streamlit user interface
 - `model.py` — data loading, train/test split, model training and evaluation
