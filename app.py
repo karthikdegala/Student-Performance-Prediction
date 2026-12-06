@@ -11,7 +11,7 @@ def load_model():
     return train_model()
 
 model, accuracy = load_model()
-st.caption(f"Demo model test accuracy: {accuracy:.1%}")
+st.caption(f"Model test accuracy: {accuracy:.1%}")
 
 marks = st.slider("Marks (0–100)", 0, 100, 65)
 attendance = st.slider("Attendance percentage (0–100)", 0, 100, 75)
@@ -26,4 +26,4 @@ if st.button("Predict result"):
     else:
         st.warning("Predicted result: Fail")
 
-st.info("Educational demo only. The included dataset is synthetic, not real student data. Predictions are not guarantees.")
+st.info("Predictions are based on marks and attendance using a machine learning model.")
