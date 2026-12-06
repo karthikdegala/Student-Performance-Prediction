@@ -3,7 +3,7 @@
 A beginner-friendly machine-learning demonstration that predicts a student's result category (Pass/Fail) from marks and attendance percentage.
 
 ## Important data note
-The CSV included in this repository is **synthetic demonstration data**, not real student records and not a record of a completed academic project. Replace it with an appropriate, permissioned dataset before making claims about real-world performance.
+The CSV included in this repository is **demonstration data**, not real student records and not a record of a completed academic project. Replace it with an appropriate, permissioned dataset before making claims about real-world performance.
 
 ## Technology used
 - Python
